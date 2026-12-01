@@ -20,7 +20,7 @@ body {
 
 /* cambio de color de fondo */
 header {
-    background-color: #f7f1ef;
+    background-color: #ffffff;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -70,12 +70,12 @@ h1 {
 }
 
 h2 {
-    font-size: 2.5rem;
+    font-size: 2rem;
 
 }
 
 h3 {
-    font-size: 2rem;
+    font-size: 1.5rem;
 
 }
 
@@ -230,6 +230,147 @@ main figcaption {
     margin-top: 1rem;
 
 }
+
+/* estilo en contacto */
+
+.contenedorgrilla {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(4, auto);
+    grid-template-areas:
+        "vertical"
+        "cuadro1"
+        "cuadro2"
+        " horizontal";
+    gap: 20px;
+    padding: 2rem;
+
+
+}
+
+@media (min-width: 1024px) {
+    .contenedorgrilla {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(2, 250px);
+        grid-template-areas:
+            "vertical cuadro1 cuadro1"
+            "vertical cuadro2  horizontal";
+        gap: 20px;
+        padding: 2rem;
+
+    }
+}
+
+.imagenuno {
+    grid-area: vertical;
+}
+
+
+.imagendos {
+    grid-area: cuadro1;
+
+}
+
+.imagentres {
+    grid-area: cuadro2;
+
+}
+
+.imagencuatro {
+    grid-area: horizontal;
+
+}
+
+
+.contenedorgrilla figure {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+
+}
+
+.contenedorgrilla img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+
+
+}
+
+
+/* Responsive - Sobre mi */
+
+.sobre-mi {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "titulo"
+        "subtitulo"
+        "texto1"
+        "texto2"
+        "texto3"
+        "imagen";
+    gap: 15px;
+    padding: 2rem;
+    text-align: center;
+}
+
+.sobre-mi h1 {
+    grid-area: titulo;
+}
+
+.sobre-mi h2 {
+    grid-area: subtitulo;
+}
+
+.sobre-mi p:nth-of-type(1) {
+    grid-area: texto1;
+}
+
+.sobre-mi p:nth-of-type(2) {
+    grid-area: texto2;
+}
+
+.sobre-mi p:nth-of-type(3) {
+    grid-area: texto3;
+}
+
+.sobre-mi figure {
+    grid-area: imagen;
+    margin: 0;
+}
+
+.sobre-mi img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Diseño escritorio */
+
+@media (min-width: 1024px) {
+    .sobre-mi {
+        grid-template-columns: 1.2fr 1fr;
+        grid-template-areas:
+            "titulo imagen"
+            "subtitulo imagen"
+            "texto1 imagen"
+            "texto2 imagen"
+            "texto3 imagen";
+        gap: 20px;
+        max-width: 1100px;
+        margin: auto;
+    }
+
+    .sobre-mi img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
 
 footer {
     background-color: #F2F2F2;
