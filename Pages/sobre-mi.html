@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
     <link rel="stylesheet" href="../styles/styles.css">
     <title>cocoa beauty nosotros </title>
 </head>
@@ -12,32 +13,28 @@
 
 
 
-    <header>
-        <div class="logo">
-            <img src="../ASSETS/logo cocoa.png" alt="logo de cocoa beauty">
+    <header class="site-header">
+    <nav class="navbar navbar-expand-lg navbar-light bg-white" aria-label="Navegación principal">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <img src="../ASSETS/logo cocoa.png" alt="Cocoa Beauty" class="logo-cocoa">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCocoa"
+                aria-controls="navbarCocoa" aria-expanded="false" aria-label="Abrir menú de navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarCocoa">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="./sobre-mi.html">Sobre mí</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./proyectos.html">Proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./servicios.html">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./contacto.html">Contacto</a></li>
+                </ul>
+            </div>
         </div>
-        <nav>
-
-            <ul>
-                <li>
-                    <a href="../index.html">Home</a>
-                </li>
-                <li>
-                    <a href="#">sobremi</a>
-                </li>
-                <li>
-                    <a href="./proyectos.html">proyectos</a>
-                </li>
-                <li>
-                    <a href="./servicios.html">servicios</a>
-                </li>
-                <li>
-                    <a href="./contacto.html">Contacto</a>
-                </li>
-
-            </ul>
-        </nav>
-    </header>
+    </nav>
+</header>
     <main class="sobre-mi">
         <h1>Nuestra esencia</h1>
         <h2>Detrás de Cocoa hay un equipo apasionado por el arte del cuidado y la estética consciente.</h2>
@@ -81,6 +78,7 @@
             width="600" height="450" allowfullscreen="" loading="lazy"
             referrerpolicy="strict-origin-when-cross-origin"></iframe>
     </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
 </body>
 
 </html>

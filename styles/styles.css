@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Playwrite+IT+Trad:wght@100..400&display=swap');
 
 html {
-    font-size: 62.5%;
+    font-size: 100%;
 
 }
 
@@ -18,18 +18,53 @@ body {
 
 }
 
-/* cambio de color de fondo */
-header {
+/* Encabezado y navegación Bootstrap */
+.site-header {
     background-color: #ffffff;
+    box-shadow: 0 2px 12px rgba(102, 56, 40, 0.08);
+}
+
+.site-header .navbar {
+    padding: 1rem 0;
+}
+
+.logo-cocoa {
+    width: 100px;
+    height: auto;
+    display: block;
+}
+
+.site-header .navbar-nav {
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    gap: 2rem;
+    gap: 12px;
+}
+
+.site-header .nav-link {
+    color: #663828;
+    font-family: "Playfair Display", serif;
+    font-size: 16px;
+    padding: 10px 14px;
+    border-radius: 24px;
+    transition: color .25s ease, background-color .25s ease, transform .25s ease;
+}
+
+.site-header .nav-link.active {
+    color: #ffffff;
+    background-color: #663828;
+}
+
+.site-header .navbar-toggler {
+    border-color: #663828;
+}
+
+.site-header .navbar-toggler:focus {
+    box-shadow: 0 0 0 .2rem rgba(102, 56, 40, .25);
 }
 
 ul {
     display: flex;
-    gap: 1.3rem;
+    gap: 13px;
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
@@ -45,7 +80,7 @@ ul {
 
 .logo {
 
-    width: 10rem;
+    width: 100px;
 }
 
 
@@ -65,17 +100,17 @@ h6 {
 }
 
 h1 {
-    font-size: 3rem;
+    font-size: 30px;
 
 }
 
 h2 {
-    font-size: 2rem;
+    font-size: 20px;
 
 }
 
 h3 {
-    font-size: 1.5rem;
+    font-size: 15px;
 
 }
 
@@ -95,22 +130,15 @@ a {
     color: #663828;
     text-decoration: none;
     font-family: "Playfair display", serif;
-    font-size: 1.6rem;
+    font-size: 16px;
 
 }
 
-nav ul {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 30px;
-    padding: 15px;
 
-}
 
 p {
     font-family: "Playfair display", serif;
-    font-size: 1.6rem;
+    font-size: 16px;
     line-height: 1.6;
 
 }
@@ -122,31 +150,33 @@ main {
     display: flex;
     flex-direction: column;
     align-items: center;
-    margin-top: 3rem;
+    margin-top: 30px;
 
 }
 
 .sectionimpar {
     background-color: #663828;
     color: #f7f1ef;
-    padding: 3rem;
+    padding: 30px;
     display: flex;
     flex-direction: column;
     align-items: center;
-    margin-top: 3rem;
+    margin-top: 30px;
     gap: 20px;
 
 }
 
 .boton {
-    font-size: 1.7rem;
-    /* propiedades de box model*/
-    border: 2px #F2F2F2;
-    /*borde*/
-    /*relleno de la caja*/
-    padding-top: 2rem;
-    /* espacio fuera del borde */
-    margin: 2rem;
+    display: inline-block;
+    font-size: 17px;
+    border: 1px solid #f2f2f2;
+    border-radius: 28px;
+    padding: 10px 24px;
+    margin: 20px;
+    color: #663828;
+    background-color: #f7f1ef;
+    font-family: "Playfair Display", serif;
+    text-decoration: none;
 }
 
 .sectionpar {
@@ -154,7 +184,7 @@ main {
     display: flex;
     flex-direction: column;
     align-items: center;
-    margin-top: 3rem;
+    margin-top: 30px;
     gap: 20px;
 }
 
@@ -225,9 +255,9 @@ main figure img {
 }
 
 main figcaption {
-    font-size: 1.8rem;
+    font-size: 18px;
     text-align: center;
-    margin-top: 1rem;
+    margin-top: 10px;
 
 }
 
@@ -243,7 +273,7 @@ main figcaption {
         "cuadro2"
         " horizontal";
     gap: 20px;
-    padding: 2rem;
+    padding: 20px;
 
 
 }
@@ -257,7 +287,7 @@ main figcaption {
             "vertical cuadro1 cuadro1"
             "vertical cuadro2  horizontal";
         gap: 20px;
-        padding: 2rem;
+        padding: 20px;
 
     }
 }
@@ -313,7 +343,7 @@ main figcaption {
         "texto3"
         "imagen";
     gap: 15px;
-    padding: 2rem;
+    padding: 20px;
     text-align: center;
 }
 
@@ -375,8 +405,8 @@ main figcaption {
 footer {
     background-color: #F2F2F2;
     color: #663828;
-    margin-top: 3rem;
-    font-size: 2rem;
+    margin-top: 30px;
+    font-size: 20px;
     display: flex;
     justify-content: space-around;
     align-self: center;
@@ -417,4 +447,126 @@ footer iframe {
     width: 300px;
     height: 200px;
     border: 0;
+}
+
+/* Estados interactivos solicitados en la entrega */
+a,
+button,
+.boton,
+.tarjeta {
+    transition: color .25s ease, background-color .25s ease, border-color .25s ease,
+        box-shadow .25s ease, transform .25s ease;
+}
+
+.site-header .nav-link:hover {
+    color: #ffffff;
+    background-color: #8b6252;
+    transform: translateY(-2px);
+}
+
+.site-header .nav-link:focus-visible,
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #b98970;
+    outline-offset: 3px;
+}
+
+.site-header .nav-link:active,
+button:active,
+.boton:active {
+    transform: scale(.97);
+}
+
+.tarjeta:hover {
+    box-shadow: 0 8px 22px rgba(102, 56, 40, .14);
+    transform: translateY(-4px);
+}
+
+/* Carruseles Bootstrap */
+.cocoa-carousel {
+    width: min(100%, 760px);
+    margin: 1rem auto 2rem;
+    overflow: hidden;
+    border-radius: 16px;
+    background-color: #663828;
+}
+
+.cocoa-carousel .carousel-item {
+    height: 390px;
+    background-color: #663828;
+}
+
+.cocoa-carousel .carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: .88;
+}
+
+.cocoa-carousel .carousel-caption {
+    left: 10%;
+    right: 10%;
+    bottom: 1.5rem;
+    padding: 12px 16px;
+    border-radius: 12px;
+    background: rgba(65, 37, 27, .62);
+}
+
+.cocoa-carousel .carousel-caption h3 {
+    margin: 0;
+    color: #ffffff;
+    font-size: 22px;
+}
+
+.galeria-inicio {
+    width: 100%;
+    padding: 1.5rem;
+}
+
+.cocoa-carousel-resultados {
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+}
+
+@media (max-width: 991.98px) {
+    .site-header .navbar-nav {
+        align-items: stretch;
+        gap: 4px;
+        padding-top: 12px;
+    }
+
+    .site-header .nav-link {
+        text-align: center;
+    }
+}
+
+@media (max-width: 576px) {
+    .cocoa-carousel .carousel-item {
+        height: 260px;
+    }
+
+    .cocoa-carousel .carousel-caption h3 {
+        font-size: 18px;
+    }
+
+    .tarjeta {
+        width: 100%;
+    }
+}
+
+.btn-cocoa:hover {
+    color: #ffffff;
+    background-color: #8b6252;
+    border-color: #8b6252;
+}
+
+.btn-cocoa:focus-visible {
+    outline: 3px solid #b98970;
+    outline-offset: 3px;
+}
+
+.btn-cocoa:active {
+    color: #ffffff;
+    background-color: #4f2b20;
+    transform: scale(.97);
 }
